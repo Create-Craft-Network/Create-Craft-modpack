@@ -729,7 +729,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "2a001cdb3d5ac4970d422914083c27380eba8ebd40dfd435754fe6566ba78beb"
+hash = "fd7473a15dd771e7a7f53159840799afffc62dda2abc4ee95d7ee0cbeac569b2"
 metafile = true
 
 [[files]]
@@ -847,4 +847,4 @@ hash = "c4cf718bd896e9f1344d99ea2e0d68ed76484270e9942ec0696d64fa6bba30ae"
 
 [[files]]
 file = "scripts/create_recipes.zs"
-hash = "075e29c24e880c30d280d0f99a95586caf0f5e63f33ca9efa63300f9c8dc38ba"
+hash = "a4f28086013ee10d9c77e6f78c8e0c5252a30a0b35c35fbc6cf76f5dd70bfbc0"

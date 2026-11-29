@@ -72,10 +72,10 @@ recipes.addJsonRecipe("create_mechanical_crafting_sputnik", {
             "item": "create:precision_mechanism"
         },
         "W": {
-            "item": "powergrid:electrical_gizmo"
+            "item": "tfmg:voltmeter"
         },
         "Z": {
-            "item": "powergrid:battery"
+            "item": "tfmg:accumulator"
         },
         "P": {
             "item": "tfmg:generator"
