@@ -433,6 +433,11 @@ hash = "77760498665cf5c7488977d3e2e8a502f012580cb7f6e171bb90ff195ecd633a"
 metafile = true
 
 [[files]]
+file = "mods/essential.pw.toml"
+hash = "c9966bcbc6110a2526a0314ff5ed6b6e9132afe3abd4dc45e145b542f454a5fe"
+metafile = true
+
+[[files]]
 file = "mods/exposure.pw.toml"
 hash = "e7a5d6852befbfa5d45fb38046162142df8d4865fb8bcd5fa388e047ce206855"
 metafile = true
