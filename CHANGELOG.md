@@ -26,6 +26,7 @@ We decided it fits better into the theme of our server.
 - Veil bonk
 - Create Dreams and Desires
 - Deeper oceans
+- Chipped
 
 ## 🐛 Fixed
 
