@@ -488,11 +488,6 @@ hash = "04fea0f3f55873a7488c64d617762f430744354908e7f385f385d4fa75b535bb"
 metafile = true
 
 [[files]]
-file = "mods/grieflogger.pw.toml"
-hash = "9c2c89372bd4be31d189199d5c88871ac05170ae10e4ab9d5a07e9d029ddd42e"
-metafile = true
-
-[[files]]
 file = "mods/guideme.pw.toml"
 hash = "afbf995d300c4337cc36704087731f5c9a3d7bc49f9110bcfe72b9c345f24bd7"
 metafile = true
