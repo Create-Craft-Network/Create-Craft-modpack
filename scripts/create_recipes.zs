@@ -43,11 +43,11 @@ recipes.addJsonRecipe("create_compacting_molten_plastic", {
 recipes.addJsonRecipe("create_mechanical_crafting_sputnik", {
     "type": "create:mechanical_crafting",
     "pattern": [
-        " DPD ",
+        "HDPDI",
         "DECFD",
         "LWAWS",
         "DGCBD",
-        " DZD "
+        "JDZDK"
     ],
     "key": {
         "D": {
@@ -85,6 +85,18 @@ recipes.addJsonRecipe("create_mechanical_crafting_sputnik", {
         },
         "L": {
             "item": "tfmg:large_engine"
+        },
+        "H": {
+            "item": "advancednetherite:netherite_iron_ingot"
+        },
+        "I": {
+            "item": "advancednetherite:netherite_gold_ingot"
+        },
+        "J": {
+            "item": "advancednetherite:netherite_emerald_ingot"
+        },
+        "K": {
+            "item": "advancednetherite:netherite_diamond_ingot"
         }
     },
     "result": {
