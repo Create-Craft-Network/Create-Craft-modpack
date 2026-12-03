@@ -110,9 +110,9 @@ recipes.addJsonRecipe("create_mechanical_crafting_sputnik", {
 recipes.addJsonRecipe("create_mechanical_crafting_antigravity_drive", {
     "type": "create:mechanical_crafting",
     "pattern": [
-        "B B B",
-        "B B B",
-        "ACECA",
+        "BKBLB",
+        "BHBIB",
+        "ACECJ",
         "BGDFB",
         "BBBBB"
     ],
@@ -137,7 +137,22 @@ recipes.addJsonRecipe("create_mechanical_crafting_antigravity_drive", {
         },
         "G": {
             "item": "tfmg:generator"
-        } // <-- Dodana brakująca klamra
+        },
+        "H": {
+            "item": "tfmg:transformer"
+        },
+        "I": {
+            "item": "tfmg:turbine_engine"
+        },
+        "J": {
+            "item": "tfmg:large_engine"
+        },
+        "K": {
+            "item": "createnuclear:reactor_core"
+        },
+        "L": {
+            "item": "createbb:blue_meth"
+        }
     },
     "result": {
         "id": "alcubierre:antigravity_drive",
