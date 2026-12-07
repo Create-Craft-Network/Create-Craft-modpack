@@ -111,7 +111,7 @@ metafile = true
 
 [[files]]
 file = "mods/controlling.pw.toml"
-hash = "42ffb6f5835250003da6ca3667ff751709ea295faee43b49c365b0f6c1e8f4d8"
+hash = "266b2697108be0079af340133ffb1e06a2064f72931dfec4d4ce085eaa986b08"
 metafile = true
 
 [[files]]
@@ -271,7 +271,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-lazytick.pw.toml"
-hash = "f4a1d1004e77a359670868609cea8db3b3558b1e73a3bb2e3c66a3381fd36a3a"
+hash = "e34a40cc109afb3d488bfaf361d8fc8263ae305fcb6ad4b6ff1a4479239f2e4c"
 metafile = true
 
 [[files]]
@@ -519,7 +519,7 @@ metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"
-hash = "efa9eedb3cf2d0d531f6fe4bd711075f42eed6ad188cf5f2d8fccb417127a52c"
+hash = "da80b93fd39a2c54c64360e4966e0029854356f29d85052f128db0496e1c31fa"
 metafile = true
 
 [[files]]
@@ -544,7 +544,7 @@ metafile = true
 
 [[files]]
 file = "mods/let-it-walk.pw.toml"
-hash = "0bf08f8e608e27fcb8c7f198618e08e19dfa01602a892e8110ed04efeea23463"
+hash = "70a0eb5a18960b563c4dd96c9f6f1571c545065838bc0cae0caf933bdd1967e3"
 metafile = true
 
 [[files]]
@@ -759,12 +759,12 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "7abbd821576ea4f53d1eb07ecb3c75d8b28391b972981ba6e9c7967cb6d80f00"
+hash = "ebff4934cc1da6a0c75492c385ba5203b5dcaf94a1707259b401d51e7e3aee0a"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "1828dc11ca2009d47d05737794fbf84029216691679182c90e4f36c828dd6380"
+hash = "99adff379cd30d5724e579d1af61106d31aaff45850790a9560614ed82e1af0a"
 metafile = true
 
 [[files]]
