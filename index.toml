@@ -543,6 +543,11 @@ hash = "f01dc1bb9c873464463113ff0a4302e32c1cc9b49cc7a5dfcf352646b7f741da"
 metafile = true
 
 [[files]]
+file = "mods/let-it-walk-propulsion-fix.pw.toml"
+hash = "1707a57b4b9ed99742aea4d8479c7e3a5cf20a57e1f3babd669013b5adca15d8"
+metafile = true
+
+[[files]]
 file = "mods/let-it-walk.pw.toml"
 hash = "0bf08f8e608e27fcb8c7f198618e08e19dfa01602a892e8110ed04efeea23463"
 metafile = true
