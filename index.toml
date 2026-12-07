@@ -398,11 +398,6 @@ hash = "c2121765fa3c0ec67eb205911cddd28db3ab08ad1c5d55336a9fd7b4fa88b626"
 metafile = true
 
 [[files]]
-file = "mods/dashpanels.pw.toml"
-hash = "ddf0cd016b63954828035c8d0d104e01a90ea8cec9e7d4c45cfbdf4fcc222b69"
-metafile = true
-
-[[files]]
 file = "mods/deeper-oceans.pw.toml"
 hash = "f796566fc58b6e3ec9cb594a769ba390ef9d1e34574f7f16408a6150ccc0785b"
 metafile = true
@@ -549,7 +544,7 @@ metafile = true
 
 [[files]]
 file = "mods/let-it-walk.pw.toml"
-hash = "70a0eb5a18960b563c4dd96c9f6f1571c545065838bc0cae0caf933bdd1967e3"
+hash = "0bf08f8e608e27fcb8c7f198618e08e19dfa01602a892e8110ed04efeea23463"
 metafile = true
 
 [[files]]

@@ -27,7 +27,7 @@ We decided it fits better into the theme of our server.
 - Create Dreams and Desires
 - Deeper oceans
 - Chipped
-
+- dashpanels
 ## 🐛 Fixed
 
 ## ⚙️ Changed
