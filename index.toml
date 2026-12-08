@@ -145,6 +145,11 @@ hash = "db31dff8f093aa140e650449c292b8305743a3c6aa4dd23be942f2be7f58d60f"
 metafile = true
 
 [[files]]
+file = "mods/create-advanced-optimization.pw.toml"
+hash = "776b8329b4e2f2302d0aeeb11e693444ed228b12487405540d89bf5f4e66527a"
+metafile = true
+
+[[files]]
 file = "mods/create-aeronautics-alcubierre.pw.toml"
 hash = "6b7d1eab81e980aef92c857323159cc4b1bc0471016eddd024cc0377f76749c7"
 metafile = true
