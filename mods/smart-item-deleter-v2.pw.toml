@@ -1,0 +1,13 @@
+name = "Smart item deleter V2"
+filename = "smart_item_deleter_v2-0.4.9-neoforged.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/bhzgSHHz/versions/MzB9lM9V/smart_item_deleter_v2-0.4.9-neoforged.jar"
+hash-format = "sha512"
+hash = "5a54498741a246e6795c3b8812bfde7ec690660235f4b47a6358160ee15ddefd2fc2a9e58cca443a82abe69c98bfeba9ce884ba8a2ac880ceb0687353f341361"
+
+[update]
+[update.modrinth]
+mod-id = "bhzgSHHz"
+version = "MzB9lM9V"

@@ -1,0 +1,13 @@
+name = "Discord Statusbot"
+filename = "Statusbot-20.0-NeoForge-1.20.2+.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/G9ZpI0bU/versions/o7C6cmWi/Statusbot-20.0-NeoForge-1.20.2%2B.jar"
+hash-format = "sha512"
+hash = "531037b6020e40fc69276b346615825223ac560866abc1cb24f6bf864ac5e3d448077c383a04a1bae56973880d61ec20a9d896fb9d6794b35c598d83682221e7"
+
+[update]
+[update.modrinth]
+mod-id = "G9ZpI0bU"
+version = "o7C6cmWi"

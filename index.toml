@@ -413,6 +413,11 @@ hash = "b5f93c7de7f0b296533f51c53536c5258a8896c4e30f0fc1bdc3c51fa3b60cb5"
 metafile = true
 
 [[files]]
+file = "mods/discord-statusbot.pw.toml"
+hash = "7692992763f75c0770c832b1e4e530536e1ec8f461b9a89d69f2a43cb08e31c8"
+metafile = true
+
+[[files]]
 file = "mods/drive-by-wire-typewriter.pw.toml"
 hash = "3efe8ff82096eb5bbd645a9be7f6f6aca09baef1dcea2607ade5bf34a9160d66"
 metafile = true
@@ -490,6 +495,11 @@ metafile = true
 [[files]]
 file = "mods/geckolib.pw.toml"
 hash = "04fea0f3f55873a7488c64d617762f430744354908e7f385f385d4fa75b535bb"
+metafile = true
+
+[[files]]
+file = "mods/get-it-together-drops.pw.toml"
+hash = "6740e4eb23d0794780ac4b1da2665a97bc200ba1193d156de687bc5520553035"
 metafile = true
 
 [[files]]
@@ -758,6 +768,11 @@ hash = "aa39c956bc3e2ab77d27d56d8ed163d50aa3d937263454084f0e256d26e06037"
 metafile = true
 
 [[files]]
+file = "mods/smart-item-deleter-v2.pw.toml"
+hash = "cce026e03a36af855bcd43e1e2aede8228e87fe84b5ffdc3895a047cc58c72c7"
+metafile = true
+
+[[files]]
 file = "mods/sodium.pw.toml"
 hash = "fd7473a15dd771e7a7f53159840799afffc62dda2abc4ee95d7ee0cbeac569b2"
 metafile = true
@@ -825,6 +840,11 @@ metafile = true
 [[files]]
 file = "mods/tsa_anticheat-1.6.3.jar"
 hash = "b484db8a0fb317563fb32c97274e9ab1ab38f66b7cf123fc9cdc503de2bcf4ac"
+
+[[files]]
+file = "mods/tt20.pw.toml"
+hash = "ce98dc12b85a95375bc3ca81736231a625f98cbaf537b73bda278df07ab70c02"
+metafile = true
 
 [[files]]
 file = "mods/underground-bunkers.pw.toml"
