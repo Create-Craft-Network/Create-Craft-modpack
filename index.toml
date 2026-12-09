@@ -738,6 +738,11 @@ hash = "6741d44ca22aa760867e35817cd95df5c551032c7bac44387e49dedbf8e09e5d"
 metafile = true
 
 [[files]]
+file = "mods/servercore.pw.toml"
+hash = "33454564d216f62d011ac78fc0aa2a49977ac1161f10f4accb1d33a9934969df"
+metafile = true
+
+[[files]]
 file = "mods/shtreimel-sable-server-utility.pw.toml"
 hash = "7fa79648916ed54ae023fd14eeb1094f71267d504fc4a86525fad2cc59ead149"
 metafile = true
