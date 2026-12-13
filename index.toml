@@ -371,7 +371,7 @@ metafile = true
 
 [[files]]
 file = "mods/createcraft-player-utils-neoforge-1.21.1-2.0.0.jar"
-hash = "2a15032922cdd6976593e2c64487a969bac99c2e84807418fbdcfbdcc3502dc0"
+hash = "69a206cc11ed3e8914a57bc6e0d5824bb22b274969b1d4dc8245be4dc8264a2d"
 
 [[files]]
 file = "mods/createnuclear.pw.toml"
