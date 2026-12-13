@@ -30,7 +30,7 @@ We decided it fits better into the theme of our server.
 - Let it walk, propulsion fix
 
 ## 🐛 Fixed
-
+- Something hopefully
 ## ⚙️ Changed
 - Fresh packwiz look!
 - Additionally all mods got updated to the latest versions.
