@@ -803,8 +803,8 @@ hash = "5995decc8738d7ddccec218dfa1ed95db9eca5bb64c98fd2cede8bf9bbc837c2"
 metafile = true
 
 [[files]]
-file = "mods/spawn_utils-1.4.0.jar"
-hash = "40d874d8dc6318724bff905467f3d940cc34c0537adb95dce49d1854a6f9b7f3"
+file = "mods/spawn_utils-1.5.0.jar"
+hash = "4c4d5773f220dd06b6dc15c7cf120bf8e1b618e7eaebeae92dc917d2b04a12ec"
 
 [[files]]
 file = "mods/steam-n-rails-neoforge.pw.toml"
