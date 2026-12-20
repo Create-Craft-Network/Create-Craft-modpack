@@ -809,6 +809,10 @@ hash = "5995decc8738d7ddccec218dfa1ed95db9eca5bb64c98fd2cede8bf9bbc837c2"
 metafile = true
 
 [[files]]
+file = "mods/spawn_utils-1.6.0.jar"
+hash = "466081e656ec38ac45e41cbc80f681ccda929627854dd1d49a125fefa2a13187"
+
+[[files]]
 file = "mods/steam-n-rails-neoforge.pw.toml"
 hash = "a2681409a01e496281b21d383cb28043efc4425f7110d21dfd8b6362e258a817"
 metafile = true
