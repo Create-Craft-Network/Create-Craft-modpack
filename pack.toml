@@ -1,12 +1,12 @@
 name = "Create Craft season 7"
 author = "Awizo"
-version = "0.1.2"
+version = "7.0.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "6a69b059255e71efc434303c08c68202771ff7da394fcdf4a339ea722063867e"
+hash = "e526d0e17d1d310852effec491ccc255af0e8d531476d2e2c89994e5117ebf93"
 
 [versions]
 minecraft = "1.21.1"

@@ -200,6 +200,11 @@ hash = "3c416226b0040265cf8b2e633dd57784311797a2d7490d130f60d39a9b6bc3ae"
 metafile = true
 
 [[files]]
+file = "mods/create-cobblestone-deepslate-generators.pw.toml"
+hash = "5c6a6de1c89aa5a7f356867567a2cc2422fbe4fbaa61abd8d868bd9165fb9ea9"
+metafile = true
+
+[[files]]
 file = "mods/create-cobblestone.pw.toml"
 hash = "06196970c8a28544798a5bb278743e3637724d94548f4e1876ed4edf3d7baf47"
 metafile = true
@@ -371,7 +376,7 @@ metafile = true
 
 [[files]]
 file = "mods/createcraft-player-utils-neoforge-1.21.1-2.0.0.jar"
-hash = "2a15032922cdd6976593e2c64487a969bac99c2e84807418fbdcfbdcc3502dc0"
+hash = "69a206cc11ed3e8914a57bc6e0d5824bb22b274969b1d4dc8245be4dc8264a2d"
 
 [[files]]
 file = "mods/createnuclear.pw.toml"
@@ -801,6 +806,10 @@ metafile = true
 file = "mods/spark.pw.toml"
 hash = "5995decc8738d7ddccec218dfa1ed95db9eca5bb64c98fd2cede8bf9bbc837c2"
 metafile = true
+
+[[files]]
+file = "mods/spawn_utils-1.5.0.jar.disabled"
+hash = "4c4d5773f220dd06b6dc15c7cf120bf8e1b618e7eaebeae92dc917d2b04a12ec"
 
 [[files]]
 file = "mods/steam-n-rails-neoforge.pw.toml"

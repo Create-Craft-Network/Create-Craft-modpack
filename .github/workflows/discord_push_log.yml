@@ -1,0 +1,99 @@
+name: Discord - commitach information
+
+on:
+  push:
+    branches:
+      - '**'   # wszystkie gałęzie (bez tagów)
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Send discord webhook
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK_URL_REPO_COMMIT }}
+        run: |
+          python3 - <<'EOF'
+          import json, os, subprocess, time, urllib.error, urllib.request
+
+          webhook = os.environ.get("DISCORD_WEBHOOK")
+          if not webhook:
+              raise SystemExit("Brak sekretu DISCORD_WEBHOOK")
+
+          with open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8") as f:
+              event = json.load(f)
+
+          branch = os.environ["GITHUB_REF_NAME"]
+          repo = os.environ["GITHUB_REPOSITORY"]
+          pusher = event.get("pusher", {}).get("name", "?")
+          icons = {"A": "🟢", "M": "🟡", "D": "🔴", "R": "🔵", "C": "🔵"}
+
+          def changed_files(sha):
+              out = subprocess.check_output(
+                  ["git", "-c", "core.quotepath=false", "show", "--format=",
+                   "--name-status", "-M", "--diff-merges=first-parent", sha],
+                  text=True, encoding="utf-8", errors="replace")
+              lines = []
+              for row in out.splitlines():
+                  if not row:
+                      continue
+                  status, *paths = row.split("\t")
+                  lines.append(f"{icons.get(status[0], '⚪')} {' → '.join(paths)}")
+              return lines
+
+          def file_list(lines, limit=3500):
+              shown, size = [], 0
+              for line in lines:
+                  if size + len(line) + 1 > limit:
+                      break
+                  shown.append(line)
+                  size += len(line) + 1
+              text = "\n".join(shown) or "(brak zmian w plikach)"
+              text = "```\n" + text.replace("```", "'''") + "\n```"
+              if len(shown) < len(lines):
+                  text += f"\n…i jeszcze {len(lines) - len(shown)} plików"
+              return text
+
+          def send(payload):
+              request = urllib.request.Request(
+                  webhook,
+                  data=json.dumps(payload).encode("utf-8"),
+                  headers={"Content-Type": "application/json",
+                           "User-Agent": "github-actions-notify"})
+              for _ in range(5):
+                  try:
+                      urllib.request.urlopen(request, timeout=30)
+                      return
+                  except urllib.error.HTTPError as error:
+                      if error.code != 429:   # 429 = limit Discorda, czekamy i ponawiamy
+                          raise
+                      time.sleep(float(error.headers.get("Retry-After", 2)))
+              raise SystemExit("Discord nadal ogranicza liczbę wiadomości")
+
+          for commit in event.get("commits", []):
+              author = commit["author"].get("username") or commit["author"]["name"]
+              title = commit["message"].split("\n")[0][:240] or "(bez opisu)"
+              send({
+                  "allowed_mentions": {"parse": []},
+                  "embeds": [{
+                      "title": title,
+                      "url": commit["url"],
+                      "color": 0x5865F2,
+                      "description": file_list(changed_files(commit["id"])),
+                      "fields": [
+                          {"name": "Branch", "value": branch[:1024], "inline": True},
+                          {"name": "Commit author", "value": author[:1024], "inline": True},
+                          {"name": "puhed by", "value": pusher, "inline": True},
+                      ],
+                      "footer": {"text": f"{repo} • {commit['id'][:7]}"},
+                      "timestamp": commit["timestamp"],
+                  }],
+              })
+          EOF
