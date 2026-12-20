@@ -200,8 +200,9 @@ hash = "3c416226b0040265cf8b2e633dd57784311797a2d7490d130f60d39a9b6bc3ae"
 metafile = true
 
 [[files]]
-file = "mods/create-cobblestone-deepslate-generators-1.4.6-neoforge+1.21.1.jar"
-hash = "4007181739341fa9e8f4f73039c071c02dc6944f9593b4fd5a8cd916f2da476a"
+file = "mods/create-cobblestone-deepslate-generators.pw.toml"
+hash = "5c6a6de1c89aa5a7f356867567a2cc2422fbe4fbaa61abd8d868bd9165fb9ea9"
+metafile = true
 
 [[files]]
 file = "mods/create-cobblestone.pw.toml"
