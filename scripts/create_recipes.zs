@@ -257,6 +257,33 @@ recipes.addJsonRecipe("create_crushing_scoria_to_blaze", {
     "processingTime": 250
 });
 
+recipes.addJsonRecipe("create_crushing_limestone_merged", {
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "item": "create:limestone"
+        }
+    ],
+    "results": [
+        {
+            "id": "minecraft:quartz",
+            "count": 1,
+            "chance": 0.05
+        },
+        {
+            "id": "minecraft:lapis_lazuli",
+            "count": 1,
+            "chance": 0.02
+        },
+        {
+            "id": "tfmg:limesand",
+            "count": 1,
+            "chance": 1
+        }
+    ],
+    "processingTime": 250
+});
+
 //advanced netherite, netherite iron
 recipes.addJsonRecipe("create_compacting_advanced_netherite_iron", {
     "type": "create:compacting",

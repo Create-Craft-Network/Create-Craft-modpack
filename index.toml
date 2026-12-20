@@ -809,10 +809,6 @@ hash = "5995decc8738d7ddccec218dfa1ed95db9eca5bb64c98fd2cede8bf9bbc837c2"
 metafile = true
 
 [[files]]
-file = "mods/spawn_utils-1.5.0.jar"
-hash = "4c4d5773f220dd06b6dc15c7cf120bf8e1b618e7eaebeae92dc917d2b04a12ec"
-
-[[files]]
 file = "mods/steam-n-rails-neoforge.pw.toml"
 hash = "a2681409a01e496281b21d383cb28043efc4425f7110d21dfd8b6362e258a817"
 metafile = true
@@ -820,11 +816,6 @@ metafile = true
 [[files]]
 file = "mods/steel-armor-blocks.pw.toml"
 hash = "74224a1a64ddca85ae25c47096685800fdbc5736cb3f549980c61321603d6c33"
-metafile = true
-
-[[files]]
-file = "mods/stockbridge-refinedstrotage-create.pw.toml"
-hash = "9869067cb8053d8feaf9a7e4971920329925e5db10b3d7feef41795ffdc036c2"
 metafile = true
 
 [[files]]
@@ -917,4 +908,4 @@ hash = "c4cf718bd896e9f1344d99ea2e0d68ed76484270e9942ec0696d64fa6bba30ae"
 
 [[files]]
 file = "scripts/create_recipes.zs"
-hash = "0e0b2f474af2b4c89ba1edbb18ab63f775e26c52052bbeca2d2f1e4c358fccb2"
+hash = "9f4790dffc4b5fcb0cb5cc4033c9a11d070500f51923da45b879ef128060924e"
