@@ -4,7 +4,7 @@
 
 
 ## ✨ Added
-- Deepslate mechanical generators
+
 ## 🐛 Fixed
 
 ## ⚙️ Changed

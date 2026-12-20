@@ -3,6 +3,7 @@ hash-format = "sha256"
 [[files]]
 file = "config/packupdater.properties"
 hash = "59011d96ffeda36b3c805fa71991c1871474e9d9f4c562dcd99ac1a36fdc74f3"
+preserve = true
 
 [[files]]
 file = "mods/advanced-netherite.pw.toml"
