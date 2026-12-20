@@ -1,0 +1,13 @@
+name = "StockBridge:Refined Storage+Create"
+filename = "stockbridge-neoforge-1.21.1-2.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e2cb68e66f915461af69b488c92b47185e22d83d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10096407
+project-id = 1551188

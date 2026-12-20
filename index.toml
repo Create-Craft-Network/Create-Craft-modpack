@@ -823,6 +823,11 @@ hash = "74224a1a64ddca85ae25c47096685800fdbc5736cb3f549980c61321603d6c33"
 metafile = true
 
 [[files]]
+file = "mods/stockbridge-refinedstrotage-create.pw.toml"
+hash = "9869067cb8053d8feaf9a7e4971920329925e5db10b3d7feef41795ffdc036c2"
+metafile = true
+
+[[files]]
 file = "mods/structure-essentials-forge-fabric.pw.toml"
 hash = "797e3147d783984fbfcfcb93ba9d31673a1739cd95f11c6388288e51053f8ef3"
 metafile = true
