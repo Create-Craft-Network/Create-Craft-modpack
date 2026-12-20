@@ -3,7 +3,6 @@ hash-format = "sha256"
 [[files]]
 file = "config/packupdater.properties"
 hash = "59011d96ffeda36b3c805fa71991c1871474e9d9f4c562dcd99ac1a36fdc74f3"
-preserve = true
 
 [[files]]
 file = "mods/advanced-netherite.pw.toml"
@@ -199,6 +198,10 @@ metafile = true
 file = "mods/create-central-kitchen.pw.toml"
 hash = "3c416226b0040265cf8b2e633dd57784311797a2d7490d130f60d39a9b6bc3ae"
 metafile = true
+
+[[files]]
+file = "mods/create-cobblestone-deepslate-generators-1.4.6-neoforge+1.21.1.jar"
+hash = "4007181739341fa9e8f4f73039c071c02dc6944f9593b4fd5a8cd916f2da476a"
 
 [[files]]
 file = "mods/create-cobblestone.pw.toml"
@@ -804,7 +807,7 @@ hash = "5995decc8738d7ddccec218dfa1ed95db9eca5bb64c98fd2cede8bf9bbc837c2"
 metafile = true
 
 [[files]]
-file = "mods/spawn_utils-1.5.0.jar"
+file = "mods/spawn_utils-1.5.0.jar.disabled"
 hash = "4c4d5773f220dd06b6dc15c7cf120bf8e1b618e7eaebeae92dc917d2b04a12ec"
 
 [[files]]
