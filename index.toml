@@ -809,10 +809,6 @@ hash = "5995decc8738d7ddccec218dfa1ed95db9eca5bb64c98fd2cede8bf9bbc837c2"
 metafile = true
 
 [[files]]
-file = "mods/spawn_utils-1.5.0.jar.disabled"
-hash = "4c4d5773f220dd06b6dc15c7cf120bf8e1b618e7eaebeae92dc917d2b04a12ec"
-
-[[files]]
 file = "mods/steam-n-rails-neoforge.pw.toml"
 hash = "a2681409a01e496281b21d383cb28043efc4425f7110d21dfd8b6362e258a817"
 metafile = true
@@ -912,4 +908,4 @@ hash = "c4cf718bd896e9f1344d99ea2e0d68ed76484270e9942ec0696d64fa6bba30ae"
 
 [[files]]
 file = "scripts/create_recipes.zs"
-hash = "0e0b2f474af2b4c89ba1edbb18ab63f775e26c52052bbeca2d2f1e4c358fccb2"
+hash = "8b9f5d5a506e64192fb30d8f37b1f28496aa52bfe175da9c86ebb89dcbc2d3ce"

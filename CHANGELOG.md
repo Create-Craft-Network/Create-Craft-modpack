@@ -6,7 +6,7 @@
 ## ✨ Added
 
 ## 🐛 Fixed
-
+- Recipe bug for limestone
 ## ⚙️ Changed
 
 ## 🗑️ Removed

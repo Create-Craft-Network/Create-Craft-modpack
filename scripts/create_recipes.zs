@@ -635,6 +635,11 @@ recipes.addJsonRecipe("create_crushing_limestone", {
             "id": "minecraft:lapis_lazuli",
             "count": 1,
             "chance": 0.02
+        },
+        {
+            "id": "tfmg:limesand",
+            "count": 1,
+            "chance": 1
         }
     ],
     "processingTime": 250
