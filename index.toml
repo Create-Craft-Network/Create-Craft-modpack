@@ -21,11 +21,6 @@ hash = "3f866cfbaad92b14b25f4b132310c895d83e364bcd2aa2b0375796be42f99480"
 metafile = true
 
 [[files]]
-file = "mods/aeronautics-replay.pw.toml"
-hash = "a16258f32e565494e22eb09e0018c7313e2c9b9714e7ddfde0f3570fb4751a48"
-metafile = true
-
-[[files]]
 file = "mods/alternate-current.pw.toml"
 hash = "571293a6ddb6b5ea7b9c1f5454d0cfc584a5aa50397942bea4906d3b54e02e02"
 metafile = true
@@ -107,7 +102,7 @@ metafile = true
 
 [[files]]
 file = "mods/combatlog.pw.toml"
-hash = "78b50edc34cea62756d69bfd02d3c3f4b1f3f7868c9c5ad7b68e129a79b814ef"
+hash = "c57f829f5c61deca20d2a450ebefd1453b34a20fdef41e1f3f01bf0a9ce56ac9"
 metafile = true
 
 [[files]]
@@ -710,11 +705,6 @@ metafile = true
 [[files]]
 file = "mods/refined-storage.pw.toml"
 hash = "aaf0d7287d0b48ed96307ffa1fd8bbe7a3d6bfc837be1e6ba42c09063b988e69"
-metafile = true
-
-[[files]]
-file = "mods/reforgedplay-fix.pw.toml"
-hash = "714c53834dc0024c04a97c96c7c0af20650d46bb3985e4a352e50283f7d92e7b"
 metafile = true
 
 [[files]]
