@@ -14,6 +14,6 @@ version = "tTmUhGBg"
 
 [option]
 optional = true
-default = true
+default = false
 packupdater-allow-restricted = false
 description = "Client side recording. Recommended addon for replay mod."

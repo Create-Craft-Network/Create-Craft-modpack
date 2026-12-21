@@ -14,6 +14,6 @@ version = "4IJDrm6U"
 
 [option]
 optional = true
-default = true
+default = false
 packupdater-allow-restricted = false
 description = "Client side recording. Recommended for recording if you have to report someone."
