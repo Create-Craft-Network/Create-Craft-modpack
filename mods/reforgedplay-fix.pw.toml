@@ -1,0 +1,19 @@
+name = "ReForgedPlay-Fix"
+filename = "reforgedplay-fix-1.21.1-0.3.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/PWiV0RFf/versions/4IJDrm6U/reforgedplay-fix-1.21.1-0.3.2.jar"
+hash-format = "sha512"
+hash = "884710527822631f0f7a54049bc7fd018fc67755a2dc63d1966b2ba2d33e2de40b85404d44af6931714e9da24036c27d926dc928033ffa10ea932d8a77896e6a"
+
+[update]
+[update.modrinth]
+mod-id = "PWiV0RFf"
+version = "4IJDrm6U"
+
+[option]
+optional = true
+default = true
+packupdater-allow-restricted = false
+description = "Client side recording. Recommended for recording if you have to report someone."
