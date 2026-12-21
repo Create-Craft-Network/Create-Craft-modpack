@@ -22,7 +22,7 @@ metafile = true
 
 [[files]]
 file = "mods/aeronautics-replay.pw.toml"
-hash = "f1341d8309cca10f68ea67276d3bbdf82c176d7cd5edf7494f525066f71f0348"
+hash = "a16258f32e565494e22eb09e0018c7313e2c9b9714e7ddfde0f3570fb4751a48"
 metafile = true
 
 [[files]]
@@ -710,7 +710,7 @@ metafile = true
 
 [[files]]
 file = "mods/reforgedplay-fix.pw.toml"
-hash = "d03fcccd15a2762f9ff5ba719a395b2d78588e6ce3ea7211733f7d4dcda4ad0d"
+hash = "714c53834dc0024c04a97c96c7c0af20650d46bb3985e4a352e50283f7d92e7b"
 metafile = true
 
 [[files]]
