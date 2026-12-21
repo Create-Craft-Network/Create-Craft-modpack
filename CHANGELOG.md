@@ -1,5 +1,5 @@
 
-# 🚀 Create Craft - Version 7.0.0
+# 🚀 Create Craft - Version 7.1.0
 ## Update message:
 
 
