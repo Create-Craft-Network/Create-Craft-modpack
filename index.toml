@@ -106,11 +106,6 @@ hash = "2acaff560bbda5741538528a2967355ec86a8f7564adba0b2316989c66892374"
 metafile = true
 
 [[files]]
-file = "mods/combatlog.pw.toml"
-hash = "f7cb0adb216edb4b2a6c4c1879f073a011c7dca3389146fd9839cf86f108151b"
-metafile = true
-
-[[files]]
 file = "mods/configurable.pw.toml"
 hash = "dcd40eb17aefa2335e200f44114967260f5b5bc3dbae4e426c19dabcc89a6019"
 metafile = true
