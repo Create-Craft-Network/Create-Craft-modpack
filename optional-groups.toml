@@ -14,9 +14,10 @@ mods = [
     "mods/entityculling.pw.toml",
 ]
 
+[[groups]]
 id = "replay"
 name = "Replay mod"
-description = "Record word around you!"
+description = "Record world around you!"
 mods = [
     "mods/reforgedplay-fix.pw.toml",
     "mods/aeronautics-replay.pw.toml",

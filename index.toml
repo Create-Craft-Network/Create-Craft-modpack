@@ -923,7 +923,7 @@ metafile = true
 
 [[files]]
 file = "optional-groups.toml"
-hash = "9d68da9c433bb48dc7eebd23a9fc2875b93ce673a81f78a80f0a2f59f00cf7b6"
+hash = "e7e182101223ffe1d52c141b782113a9f575af7439bb553d2565dfc1df78abcc"
 
 [[files]]
 file = "scripts/create_recipes.zs"
