@@ -37,7 +37,7 @@ metafile = true
 
 [[files]]
 file = "mods/backuputils.pw.toml"
-hash = "6cc84f098d4057d317e3a20c8398846049e031952e86f217e82033b0a83baaaf"
+hash = "81ae41c3dce5e0a029545fc548a4fb4e7f507f29e249e15d2499b26238bb8f6e"
 metafile = true
 
 [[files]]
