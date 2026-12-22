@@ -101,11 +101,6 @@ hash = "2acaff560bbda5741538528a2967355ec86a8f7564adba0b2316989c66892374"
 metafile = true
 
 [[files]]
-file = "mods/combatlog.pw.toml"
-hash = "c57f829f5c61deca20d2a450ebefd1453b34a20fdef41e1f3f01bf0a9ce56ac9"
-metafile = true
-
-[[files]]
 file = "mods/configurable.pw.toml"
 hash = "dcd40eb17aefa2335e200f44114967260f5b5bc3dbae4e426c19dabcc89a6019"
 metafile = true
@@ -381,8 +376,8 @@ hash = "bdd29c8a22832f076d1b055648b3ed0d3eaa9171eca2f8112a8020617f7b13f7"
 metafile = true
 
 [[files]]
-file = "mods/createcraft-event-1.4.0.jar"
-hash = "587af27f1f5a43fd03b581684d12c7ab706a8e4b82b2fc8d01d39e13068717d7"
+file = "mods/createcraft-event-1.4.2.jar"
+hash = "2ec831bdd147b349bf351d2362adfb361f551533d333a4aa0fb171c3d4f896ef"
 
 [[files]]
 file = "mods/createcraft-player-utils-neoforge-1.21.1-2.0.0.jar"
@@ -917,7 +912,7 @@ metafile = true
 
 [[files]]
 file = "optional-groups.toml"
-hash = "e7e182101223ffe1d52c141b782113a9f575af7439bb553d2565dfc1df78abcc"
+hash = "c4cf718bd896e9f1344d99ea2e0d68ed76484270e9942ec0696d64fa6bba30ae"
 
 [[files]]
 file = "scripts/create_recipes.zs"
