@@ -376,8 +376,8 @@ hash = "bdd29c8a22832f076d1b055648b3ed0d3eaa9171eca2f8112a8020617f7b13f7"
 metafile = true
 
 [[files]]
-file = "mods/createcraft-event-1.4.2.jar"
-hash = "2ec831bdd147b349bf351d2362adfb361f551533d333a4aa0fb171c3d4f896ef"
+file = "mods/createcraft-event-1.4.3.jar"
+hash = "27f81148668993cc0bf6ad0b40c7c14b0db5e3292eb0d569e695efe4647c35e6"
 
 [[files]]
 file = "mods/createcraft-player-utils-neoforge-1.21.1-2.0.0.jar"
