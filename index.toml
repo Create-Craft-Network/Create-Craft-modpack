@@ -376,6 +376,10 @@ hash = "bdd29c8a22832f076d1b055648b3ed0d3eaa9171eca2f8112a8020617f7b13f7"
 metafile = true
 
 [[files]]
+file = "mods/createcraft-event-1.4.2.jar"
+hash = "2ec831bdd147b349bf351d2362adfb361f551533d333a4aa0fb171c3d4f896ef"
+
+[[files]]
 file = "mods/createcraft-player-utils-neoforge-1.21.1-2.0.0.jar"
 hash = "69a206cc11ed3e8914a57bc6e0d5824bb22b274969b1d4dc8245be4dc8264a2d"
 
@@ -807,6 +811,10 @@ metafile = true
 file = "mods/spark.pw.toml"
 hash = "5995decc8738d7ddccec218dfa1ed95db9eca5bb64c98fd2cede8bf9bbc837c2"
 metafile = true
+
+[[files]]
+file = "mods/spawn_utils-1.6.0.jar"
+hash = "466081e656ec38ac45e41cbc80f681ccda929627854dd1d49a125fefa2a13187"
 
 [[files]]
 file = "mods/steam-n-rails-neoforge.pw.toml"
