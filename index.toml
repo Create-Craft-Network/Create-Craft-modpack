@@ -36,11 +36,6 @@ hash = "f54cf71372645810ce22b0ba68e706139565437150e4cfd22bde4c14606099c4"
 metafile = true
 
 [[files]]
-file = "mods/backuputils.pw.toml"
-hash = "dac9bc2db010528ccd2c8409440906cb9c5f070e0016e661fd494b75253c124f"
-metafile = true
-
-[[files]]
 file = "mods/bellsandwhistles.pw.toml"
 hash = "84fd12a30b0fecc1df5c03b6ec1bcbd6263211e65e17f24075a54773af6bfaff"
 metafile = true
@@ -103,11 +98,6 @@ metafile = true
 [[files]]
 file = "mods/clumps.pw.toml"
 hash = "2acaff560bbda5741538528a2967355ec86a8f7564adba0b2316989c66892374"
-metafile = true
-
-[[files]]
-file = "mods/combatlog.pw.toml"
-hash = "c57f829f5c61deca20d2a450ebefd1453b34a20fdef41e1f3f01bf0a9ce56ac9"
 metafile = true
 
 [[files]]
@@ -384,10 +374,6 @@ metafile = true
 file = "mods/createadvlogistics.pw.toml"
 hash = "bdd29c8a22832f076d1b055648b3ed0d3eaa9171eca2f8112a8020617f7b13f7"
 metafile = true
-
-[[files]]
-file = "mods/createcraft-event-1.4.3.jar"
-hash = "27f81148668993cc0bf6ad0b40c7c14b0db5e3292eb0d569e695efe4647c35e6"
 
 [[files]]
 file = "mods/createcraft-player-utils-neoforge-1.21.1-2.0.0.jar"
