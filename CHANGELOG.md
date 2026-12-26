@@ -4,7 +4,8 @@
 
 
 ## ✨ Added
-
+- Event mod!!! Read more at <#1488529925484052550>
+- Trashcans! Please use them instead of dumping the items into lava
 ## 🐛 Fixed
 
 ## ⚙️ Changed
