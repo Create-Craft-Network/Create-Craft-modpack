@@ -844,7 +844,12 @@ metafile = true
 
 [[files]]
 file = "mods/supermartijn642s-config-lib.pw.toml"
-hash = "2e42245826ce70d4ad673addb0e5244da388841f1484f03ee5a9426ee33b2229"
+hash = "62bd7012826fdcccf17a089055be67f87fb7335c88e73efc52bc9e51a1bf3188"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-core-lib.pw.toml"
+hash = "2a116c1b47f5c4122701176acf588bf4818b04640121da6f069ed0428e798029"
 metafile = true
 
 [[files]]
@@ -860,6 +865,11 @@ metafile = true
 [[files]]
 file = "mods/tfmw.pw.toml"
 hash = "2cb3668df9cb47a6a8a5d7a0cc0806d494cbc5502358e78c79ae6253e8de4911"
+metafile = true
+
+[[files]]
+file = "mods/trash-cans.pw.toml"
+hash = "e8e63e7751b77415f440ab66fe86cee8cf5fff296bdff9845c464efe9e7cf25b"
 metafile = true
 
 [[files]]
