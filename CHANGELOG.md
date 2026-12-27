@@ -8,6 +8,7 @@
 - Combatlogger - prvents combat logging
 - Numismatics Tax - adds taxes to vendors
 - Tax added to trades
+- Some optimization mods
 ## 🐛 Fixed
 
 ## ⚙️ Changed

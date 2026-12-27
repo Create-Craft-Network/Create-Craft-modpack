@@ -1,14 +1,14 @@
 name = "numismaticstax"
-filename = "numismaticstax-1.0.jar"
+filename = "numismaticstax-1.1.jar"
 side = "both"
 
 [download]
-url = "https://github.com/Piotrusek/numismaticsTax/releases/download/v1.0/numismaticstax-1.0.jar"
+url = "https://github.com/Piotrusek/numismaticsTax/releases/download/v1.1/numismaticstax-1.1.jar"
 hash-format = "sha256"
-hash = "f91b60ef92484ba854a5f364ca47379d10b4d0b312a2e04b674a0bfd92912014"
+hash = "de089958e4fe26fa2396ad1b31fe444fa4e2c25d4f74c328e4c9dc1cebdb3fc1"
 
 [update]
 [update.github]
 regex = "^numismaticstax-.*\\.jar$"
 slug = "Piotrusek/numismaticsTax"
-tag = "v1.0"
+tag = "v1.1"
