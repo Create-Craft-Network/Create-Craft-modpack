@@ -660,7 +660,7 @@ metafile = true
 
 [[files]]
 file = "mods/numismaticsTax.pw.toml"
-hash = "13e83f4a0e6cbbd6fefe121ec59bf48dff37a063d85de6529e59972f75589190"
+hash = "1d5f943a2e6fd63c166f0a2fee3eee22df4790e28652cf0ab4b356751fe1b725"
 metafile = true
 
 [[files]]

@@ -5,7 +5,7 @@ side = "both"
 [download]
 url = "https://github.com/Piotrusek/numismaticsTax/releases/download/v1.1/numismaticstax-1.1.jar"
 hash-format = "sha256"
-hash = "de089958e4fe26fa2396ad1b31fe444fa4e2c25d4f74c328e4c9dc1cebdb3fc1"
+hash = "d4c7e73c67553af1098aa2524e286c374b90b7c3e037191654504b4676aec7f8"
 
 [update]
 [update.github]
