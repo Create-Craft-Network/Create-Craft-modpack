@@ -460,7 +460,7 @@ metafile = true
 
 [[files]]
 file = "mods/essential.pw.toml"
-hash = "c9966bcbc6110a2526a0314ff5ed6b6e9132afe3abd4dc45e145b542f454a5fe"
+hash = "129905f277410e86ecb53ac4169a41da1eca11fe56f83ad31a87a66547096d17"
 metafile = true
 
 [[files]]
@@ -657,6 +657,10 @@ metafile = true
 file = "mods/numismatics.pw.toml"
 hash = "8938803461885a35dfad98d00ba94ea4d56926b263e623a53b170a1997e9bb6d"
 metafile = true
+
+[[files]]
+file = "mods/numismaticsTax.toml"
+hash = "85f9f4d5ed8f31df4037296a6a997a642e5e7e0da450f1018aa961fd7622c86a"
 
 [[files]]
 file = "mods/observable.pw.toml"

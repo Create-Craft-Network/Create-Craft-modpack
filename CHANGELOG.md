@@ -4,8 +4,9 @@
 
 
 ## ✨ Added
-- Event mod!!! Read more at <#1488529925484052550>
-- Trashcans! Please use them instead of dumping the items into lava
+- Trashcans! Please use them instead of dumping the items into lava.
+- Combatlogger - prvents combat logging
+- Numismatics Tax - adds taxes to vendors
 ## 🐛 Fixed
 
 ## ⚙️ Changed
