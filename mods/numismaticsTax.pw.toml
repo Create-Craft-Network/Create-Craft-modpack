@@ -9,6 +9,6 @@ hash = "f91b60ef92484ba854a5f364ca47379d10b4d0b312a2e04b674a0bfd92912014"
 
 [update]
 [update.github]
-regex = "^numismaticsTax-.*\\.jar$"
+regex = "^numismaticstax-.*\\.jar$"
 slug = "Piotrusek/numismaticsTax"
 tag = "v1.0"

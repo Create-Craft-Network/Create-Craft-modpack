@@ -659,8 +659,9 @@ hash = "8938803461885a35dfad98d00ba94ea4d56926b263e623a53b170a1997e9bb6d"
 metafile = true
 
 [[files]]
-file = "mods/numismaticsTax.toml"
-hash = "85f9f4d5ed8f31df4037296a6a997a642e5e7e0da450f1018aa961fd7622c86a"
+file = "mods/numismaticsTax.pw.toml"
+hash = "68eb09a07357849e272562a015b0c33cfb0cc01a0337610ced38b8910b4eb105"
+metafile = true
 
 [[files]]
 file = "mods/observable.pw.toml"
