@@ -848,6 +848,11 @@ hash = "f049cf0a452bb4bfd1294511bcf0c2b8a7136fd4c7e27f40a4681b42162547e6"
 metafile = true
 
 [[files]]
+file = "mods/stygion-optimize.pw.toml"
+hash = "c02e9c7aef4b0718452243c6d06c04b8382e094c2434d48fed62b605042198f1"
+metafile = true
+
+[[files]]
 file = "mods/supermartijn642s-config-lib.pw.toml"
 hash = "62bd7012826fdcccf17a089055be67f87fb7335c88e73efc52bc9e51a1bf3188"
 metafile = true
