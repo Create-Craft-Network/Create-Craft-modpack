@@ -1,6 +1,6 @@
 name = "STYGION Optimize"
 filename = "stygion-optimize-neoforge-1.21.1-0.8.0.1.21.1-neoforge.jar"
-side = "both"
+side = "server"
 
 [download]
 hash-format = "sha1"

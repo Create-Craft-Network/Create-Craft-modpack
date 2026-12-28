@@ -6,6 +6,10 @@ hash = "59011d96ffeda36b3c805fa71991c1871474e9d9f4c562dcd99ac1a36fdc74f3"
 preserve = true
 
 [[files]]
+file = "mods/CreateCraft-anticheat-1.0.0.jar"
+hash = "5796fe4251d54d8e01b24d408a5a195421bf7764026644050ea3a8c984e5a7ee"
+
+[[files]]
 file = "mods/advanced-netherite.pw.toml"
 hash = "ff3ae9bae59b91406577910119f4eeab80a6148f0fb661a3e88cf819943b20d2"
 metafile = true
@@ -384,6 +388,10 @@ metafile = true
 file = "mods/createadvlogistics.pw.toml"
 hash = "bdd29c8a22832f076d1b055648b3ed0d3eaa9171eca2f8112a8020617f7b13f7"
 metafile = true
+
+[[files]]
+file = "mods/createcraft-events-1.5.0.jar"
+hash = "791b51bc6c1d923f6b8cafcb05c8f1b3855555a7334346fcc46ab6eb082c4dfa"
 
 [[files]]
 file = "mods/createcraft-player-utils-neoforge-1.21.1-2.0.0.jar"
@@ -849,7 +857,7 @@ metafile = true
 
 [[files]]
 file = "mods/stygion-optimize.pw.toml"
-hash = "c02e9c7aef4b0718452243c6d06c04b8382e094c2434d48fed62b605042198f1"
+hash = "e99bd7004216a999d0f0cb6a4c3c0d1697e3df135ab4e19ec6eaa5f036cf7c6c"
 metafile = true
 
 [[files]]

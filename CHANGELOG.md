@@ -9,6 +9,8 @@
 - Numismatics Tax - adds taxes to vendors
 - Taxes added to trades
 - Some optimization mods
+- Event mod! - read more at <#1488529925484052550>
+- Better anticheat
 ## 🐛 Fixed
 
 ## ⚙️ Changed
