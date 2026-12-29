@@ -37,7 +37,7 @@ metafile = true
 
 [[files]]
 file = "mods/backuputils.pw.toml"
-hash = "18a548ad0997c30cba0cc7fcd3e46ec2cfcd199152de46c8c162fff9d178bc60"
+hash = "4c4f17b482b4f07417c9a98d7b55c095437f4233f2b4420347bf84882ff90e54"
 metafile = true
 
 [[files]]
@@ -390,8 +390,8 @@ file = "mods/createcraft-anticheat-1.2.0.jar"
 hash = "6fab75647290511b225a348f38e199e552aa1eb9ddabcc0d24224ca8735fe292"
 
 [[files]]
-file = "mods/createcraft-events-1.5.0.jar"
-hash = "791b51bc6c1d923f6b8cafcb05c8f1b3855555a7334346fcc46ab6eb082c4dfa"
+file = "mods/createcraft-events-1.5.1.jar"
+hash = "b2aba36b5a560f7fabb03c76cf555973bc3441ae373f35bcd0e8ca98a6670865"
 
 [[files]]
 file = "mods/createcraft-player-utils-neoforge-1.21.1-2.0.0.jar"
