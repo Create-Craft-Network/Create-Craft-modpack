@@ -36,6 +36,11 @@ hash = "f54cf71372645810ce22b0ba68e706139565437150e4cfd22bde4c14606099c4"
 metafile = true
 
 [[files]]
+file = "mods/backuputils.pw.toml"
+hash = "4c4f17b482b4f07417c9a98d7b55c095437f4233f2b4420347bf84882ff90e54"
+metafile = true
+
+[[files]]
 file = "mods/bellsandwhistles.pw.toml"
 hash = "84fd12a30b0fecc1df5c03b6ec1bcbd6263211e65e17f24075a54773af6bfaff"
 metafile = true
@@ -98,6 +103,11 @@ metafile = true
 [[files]]
 file = "mods/clumps.pw.toml"
 hash = "2acaff560bbda5741538528a2967355ec86a8f7564adba0b2316989c66892374"
+metafile = true
+
+[[files]]
+file = "mods/combatlog.pw.toml"
+hash = "c57f829f5c61deca20d2a450ebefd1453b34a20fdef41e1f3f01bf0a9ce56ac9"
 metafile = true
 
 [[files]]
@@ -376,6 +386,14 @@ hash = "bdd29c8a22832f076d1b055648b3ed0d3eaa9171eca2f8112a8020617f7b13f7"
 metafile = true
 
 [[files]]
+file = "mods/createcraft-anticheat-1.2.0.jar"
+hash = "6fab75647290511b225a348f38e199e552aa1eb9ddabcc0d24224ca8735fe292"
+
+[[files]]
+file = "mods/createcraft-events-1.5.1.jar"
+hash = "b2aba36b5a560f7fabb03c76cf555973bc3441ae373f35bcd0e8ca98a6670865"
+
+[[files]]
 file = "mods/createcraft-player-utils-neoforge-1.21.1-2.0.0.jar"
 hash = "69a206cc11ed3e8914a57bc6e0d5824bb22b274969b1d4dc8245be4dc8264a2d"
 
@@ -450,7 +468,7 @@ metafile = true
 
 [[files]]
 file = "mods/essential.pw.toml"
-hash = "c9966bcbc6110a2526a0314ff5ed6b6e9132afe3abd4dc45e145b542f454a5fe"
+hash = "129905f277410e86ecb53ac4169a41da1eca11fe56f83ad31a87a66547096d17"
 metafile = true
 
 [[files]]
@@ -649,6 +667,11 @@ hash = "8938803461885a35dfad98d00ba94ea4d56926b263e623a53b170a1997e9bb6d"
 metafile = true
 
 [[files]]
+file = "mods/numismaticsTax.pw.toml"
+hash = "46aea1b0db1695ce50d98d9bc9e6a829ba463f79fef6b2430a0b5affbee4b843"
+metafile = true
+
+[[files]]
 file = "mods/observable.pw.toml"
 hash = "f9cfe1c9c47eef3adabf8706e2a026e0fedce2dd4f31fabe10b8b892819e72a7"
 metafile = true
@@ -834,7 +857,12 @@ metafile = true
 
 [[files]]
 file = "mods/supermartijn642s-config-lib.pw.toml"
-hash = "2e42245826ce70d4ad673addb0e5244da388841f1484f03ee5a9426ee33b2229"
+hash = "62bd7012826fdcccf17a089055be67f87fb7335c88e73efc52bc9e51a1bf3188"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-core-lib.pw.toml"
+hash = "2a116c1b47f5c4122701176acf588bf4818b04640121da6f069ed0428e798029"
 metafile = true
 
 [[files]]
@@ -850,6 +878,11 @@ metafile = true
 [[files]]
 file = "mods/tfmw.pw.toml"
 hash = "2cb3668df9cb47a6a8a5d7a0cc0806d494cbc5502358e78c79ae6253e8de4911"
+metafile = true
+
+[[files]]
+file = "mods/trash-cans.pw.toml"
+hash = "e8e63e7751b77415f440ab66fe86cee8cf5fff296bdff9845c464efe9e7cf25b"
 metafile = true
 
 [[files]]
