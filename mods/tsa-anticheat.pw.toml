@@ -1,0 +1,14 @@
+name = "tsa-anticheat"
+filename = "tsa_anticheat-1.6.4.jar"
+side = "both"
+
+[download]
+url = "https://github.com/ZareMate/tsa-anticheat/releases/download/1.6.4/tsa_anticheat-1.6.4.jar"
+hash-format = "sha256"
+hash = "99928a789845f2cc9d867ffaf2d05d635c921a7716283e46029d0fa2413a07af"
+
+[update]
+[update.github]
+regex = "^tsa_anticheat-.*\\.jar$"
+slug = "ZareMate/tsa-anticheat"
+tag = "1.6.4"

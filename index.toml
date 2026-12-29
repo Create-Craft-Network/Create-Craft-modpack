@@ -886,8 +886,9 @@ hash = "e8e63e7751b77415f440ab66fe86cee8cf5fff296bdff9845c464efe9e7cf25b"
 metafile = true
 
 [[files]]
-file = "mods/tsa_anticheat-1.6.3.jar"
-hash = "b484db8a0fb317563fb32c97274e9ab1ab38f66b7cf123fc9cdc503de2bcf4ac"
+file = "mods/tsa-anticheat.pw.toml"
+hash = "bf2f40d5f99886c84938a9c98650a5439394fa59538d58c17afa1c50062a8d90"
+metafile = true
 
 [[files]]
 file = "mods/tt20.pw.toml"
