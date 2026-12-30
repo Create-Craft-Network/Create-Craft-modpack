@@ -710,7 +710,7 @@ metafile = true
 
 [[files]]
 file = "mods/packupdater.pw.toml"
-hash = "889dc9d6613fea62ab25a29d38bd8bbd6bfe6a64e32b9416e5e1aa9708c83cfe"
+hash = "e1dc3f4c7cb2d6c76d84a4c0a86d2ef15a7c79ecf5c298cdcb6dc27bb5da98cd"
 metafile = true
 
 [[files]]
