@@ -1,14 +1,14 @@
 name = "backuputils"
-filename = "backuputilsmod-1.7.jar"
+filename = "backuputilsmod-1.8.jar"
 side = "server"
 
 [download]
-url = "https://github.com/Piotrusek/BackupUtilsMod/releases/download/v1.7/backuputilsmod-1.7.jar"
+url = "https://github.com/Piotrusek/BackupUtilsMod/releases/download/v1.8/backuputilsmod-1.8.jar"
 hash-format = "sha256"
-hash = "ed56e95e1eab211326747d7bf4ed3b47ccec1aff3605115f0b5482bd7c30605f"
+hash = "7a63adbe43d41a15c3f865c0b5588997518781423409b3f003a261fcbbd989b2"
 
 [update]
 [update.github]
 regex = "^backuputilsmod-.*\\.jar$"
 slug = "Piotrusek/BackupUtilsMod"
-tag = "v1.7"
+tag = "v1.8"
