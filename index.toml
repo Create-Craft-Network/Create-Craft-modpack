@@ -406,12 +406,14 @@ hash = "bdd29c8a22832f076d1b055648b3ed0d3eaa9171eca2f8112a8020617f7b13f7"
 metafile = true
 
 [[files]]
-file = "mods/createcraft-anticheat-1.2.0.jar"
-hash = "6fab75647290511b225a348f38e199e552aa1eb9ddabcc0d24224ca8735fe292"
+file = "mods/createcraft-anticheat.pw.toml"
+hash = "61acb439ebb0068b85ab70cad2ceb8b8a0ac4e5a1fa01fbce83e5a369d9b8dd4"
+metafile = true
 
 [[files]]
-file = "mods/createcraft-events-1.5.1.jar"
-hash = "b2aba36b5a560f7fabb03c76cf555973bc3441ae373f35bcd0e8ca98a6670865"
+file = "mods/createcraft-events.pw.toml"
+hash = "4c0b62b60e802e96b827becd151721000f134366113d5033a6f54bef58cb9eac"
+metafile = true
 
 [[files]]
 file = "mods/createcraft-player-utils-neoforge-1.21.1-2.0.0.jar"
