@@ -6,6 +6,26 @@ hash = "59011d96ffeda36b3c805fa71991c1871474e9d9f4c562dcd99ac1a36fdc74f3"
 preserve = true
 
 [[files]]
+file = "kubejs/server_scripts/Recipe_remove.js"
+hash = "814922058be742a4050178a6412fbfbdd6cac01b785873996b80d7894c79bccd"
+
+[[files]]
+file = "kubejs/server_scripts/Steel_armor_blocks_recipes.js"
+hash = "153d36d3b5ab892352f6736a3546c9ce22382baa2e32a5ae9b72e9083cae1368"
+
+[[files]]
+file = "kubejs/server_scripts/haunting_recipes.js"
+hash = "c081b11193317fd8c04be5402af8321648d3bfa8719813fb872463b8391b1563"
+
+[[files]]
+file = "kubejs/server_scripts/recipes.js"
+hash = "0d29d4108d296f090fa28654403ff466e91104c98faf17c760cee18d702e4c9a"
+
+[[files]]
+file = "kubejs/server_scripts/remove_brass_pipe_vertical.js"
+hash = "e7512a6d7124baec32229cc96c2a74b68db8f284bea8538e7ea729c07b538c3a"
+
+[[files]]
 file = "mods/advanced-netherite.pw.toml"
 hash = "ff3ae9bae59b91406577910119f4eeab80a6148f0fb661a3e88cf819943b20d2"
 metafile = true
@@ -794,6 +814,11 @@ metafile = true
 [[files]]
 file = "mods/simple-voice-radio.pw.toml"
 hash = "377a3a4ced672bac9a1680a22da48fe6c76dccb14e4a0caf64e565d883e94792"
+metafile = true
+
+[[files]]
+file = "mods/simpletradingcooldown.pw.toml"
+hash = "d13002320457586284315f3c751f80c9debddbb39bbc454944a3e69495178e67"
 metafile = true
 
 [[files]]
