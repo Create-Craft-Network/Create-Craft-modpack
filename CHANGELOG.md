@@ -4,15 +4,18 @@
 
 
 ## ✨ Added
-- Trashcans! Please use them instead of dumping the items into lava.
-- Combatlogger - prvents combat logging
-- Numismatics Tax - adds taxes to vendors
-- Taxes added to trades
-- Event mod! - read more at <#1488529925484052550>
-- Better anticheat
+
 ## 🐛 Fixed
 
 ## ⚙️ Changed
+
+## ⬆️ Updated
+- Refined storage
+- Tps fixer
+- Jade
+- Tsa anticheat
+- CC anticheat
+- Packupdater
 
 ## 🗑️ Removed
 

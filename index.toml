@@ -407,7 +407,7 @@ metafile = true
 
 [[files]]
 file = "mods/createcraft-anticheat.pw.toml"
-hash = "61acb439ebb0068b85ab70cad2ceb8b8a0ac4e5a1fa01fbce83e5a369d9b8dd4"
+hash = "8c54eedb923dbc7267a69319f56826325693c065adb65edb6b89d8301f1f555c"
 metafile = true
 
 [[files]]
@@ -575,7 +575,7 @@ metafile = true
 
 [[files]]
 file = "mods/jade.pw.toml"
-hash = "4b0a995f7cfa19951ba585aa320a1f4ef1a755a38b608adcff2f9ddd156b195b"
+hash = "731076de8dbd5a87fe2b370ac4c23eef9d52e083d1b95c205cde2745463735be"
 metafile = true
 
 [[files]]
@@ -710,7 +710,7 @@ metafile = true
 
 [[files]]
 file = "mods/packupdater.pw.toml"
-hash = "5a2e2ba96d9a4ca5dbe7ac778b846a260134d9e1cb6d619d03ea18e2b6fe276b"
+hash = "889dc9d6613fea62ab25a29d38bd8bbd6bfe6a64e32b9416e5e1aa9708c83cfe"
 metafile = true
 
 [[files]]
@@ -740,7 +740,7 @@ metafile = true
 
 [[files]]
 file = "mods/refined-storage.pw.toml"
-hash = "aaf0d7287d0b48ed96307ffa1fd8bbe7a3d6bfc837be1e6ba42c09063b988e69"
+hash = "b965dead4b2427985c97cb4804db41014a9269dd5780a283cc9f48ede589a6a1"
 metafile = true
 
 [[files]]
@@ -765,7 +765,7 @@ metafile = true
 
 [[files]]
 file = "mods/rs-polymorph.pw.toml"
-hash = "39b981cf17a391708da15c895e582ffe5d0e2498ec07089e6a412699977fc07a"
+hash = "deb65ec1a83f02c60fbbcaf353f30f476c721c53ec47d9ffa6f1a8d3fdc10b51"
 metafile = true
 
 [[files]]
@@ -919,7 +919,7 @@ metafile = true
 
 [[files]]
 file = "mods/tt20.pw.toml"
-hash = "ce98dc12b85a95375bc3ca81736231a625f98cbaf537b73bda278df07ab70c02"
+hash = "c03408d0bc47c071d523b2ff3710a1a4ad3ce9d9c4ac3c3ba2b85575d59b80fc"
 metafile = true
 
 [[files]]

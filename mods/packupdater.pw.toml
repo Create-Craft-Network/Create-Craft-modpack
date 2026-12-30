@@ -3,12 +3,12 @@ filename = "packupdater.jar"
 side = "both"
 
 [download]
-url = "https://github.com/Jammersmurph/PackUpdater/releases/download/v1.7.0/packupdater.jar"
+url = "https://github.com/Jammersmurph/PackUpdater/releases/download/v1.8.0/packupdater.jar"
 hash-format = "sha256"
-hash = "7219a0b3ed622a68291cf4a013f61c2d0ade8f428d8222a1ee2523169b1f0f37"
+hash = "5f19869f5b097cb4150934ae3b7990cd2c55ad92746a95a2e1c52ae6c405c7a8"
 
 [update]
 [update.github]
 regex = "^packupdater\\.jar$"
 slug = "Jammersmurph/PackUpdater"
-tag = "v1.7.0"
+tag = "v1.8.0"

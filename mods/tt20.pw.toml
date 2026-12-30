@@ -1,13 +1,13 @@
 name = "TT20 (TPS Fixer)"
-filename = "tt20-0.9.3+mc1.21.1-neoforge.jar"
+filename = "tt20-0.9.4+mc1.21.1-neoforge.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/YS3ZignI/versions/q4DI94ya/tt20-0.9.3%2Bmc1.21.1-neoforge.jar"
+url = "https://cdn.modrinth.com/data/YS3ZignI/versions/d3IGhLA0/tt20-0.9.4%2Bmc1.21.1-neoforge.jar"
 hash-format = "sha512"
-hash = "8e8cd59b7b8b3c1856eba3dad664c859bcbf82b379655c18b129a8a2850bcca988330d763637d772d43dfa63901a5081a5b0bf8f44f56f62d3369c7155f4e1f8"
+hash = "d1ea241092776cdf63c3bb73d3c58d25daa46a459f83e189b6c9366963ef3edbe6dce2ccc2e88ecdb2fd26875a0f1ce45c11cf9cff2b2570162c78226ea8b44c"
 
 [update]
 [update.modrinth]
 mod-id = "YS3ZignI"
-version = "q4DI94ya"
+version = "d3IGhLA0"
